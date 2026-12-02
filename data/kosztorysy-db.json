@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T20:55:27.129Z"
+    "updatedAt": "2026-12-02T20:56:10.531Z"
   },
   "priceList": [
     {
@@ -90,14 +90,14 @@
     },
     {
       "id": "srv-1795519818476",
-      "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
+      "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
       "unit": "min",
       "price": 460,
       "color": "#fef7dc"
     },
     {
       "id": "srv-1795519819540",
-      "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, <60 instrumentów",
+      "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, <60 instrumentów",
       "unit": "min",
       "price": 670,
       "color": "#fef7dc"
