@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T20:57:10.720Z"
+    "updatedAt": "2026-12-02T20:58:07.297Z"
   },
   "priceList": [
     {
@@ -328,6 +328,38 @@
     }
   ],
   "estimates": [
+    {
+      "id": "est-1796245062986-mj8i",
+      "status": "final",
+      "archived": false,
+      "title": "",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796245083839-swm",
+          "type": "service",
+          "sourceServiceId": "srv-1795519818476",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
+          "unit": "min",
+          "qty": 1,
+          "price": 460,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T20:57:42.986Z",
+      "updatedAt": "2026-12-02T20:58:07.296Z",
+      "finalizedAt": "2026-12-02T20:58:07.296Z",
+      "summary": {
+        "gross": 460,
+        "discount": 0,
+        "total": 460
+      }
+    },
     {
       "id": "est-1796245030716-vry4",
       "status": "final",
