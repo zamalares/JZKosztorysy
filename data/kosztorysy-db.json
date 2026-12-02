@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T13:17:19.721Z"
+    "updatedAt": "2026-12-02T13:19:31.054Z"
   },
   "priceList": [
     {
@@ -330,9 +330,9 @@
   "estimates": [
     {
       "id": "est-1796217290514-rcth",
-      "status": "draft",
+      "status": "final",
       "archived": false,
-      "title": "Masz coś",
+      "title": "Masz coś ECO",
       "client": "",
       "validFrom": "2026-12-02",
       "validTo": "2026-12-16",
@@ -347,7 +347,7 @@
           "qty": 3,
           "price": 390,
           "color": "#fef7dc",
-          "discount": "",
+          "discount": "50%",
           "note": ""
         },
         {
@@ -400,12 +400,13 @@
         }
       ],
       "createdAt": "2026-12-02T13:14:50.514Z",
-      "updatedAt": "2026-12-02T13:17:19.721Z",
+      "updatedAt": "2026-12-02T13:19:31.054Z",
       "summary": {
-        "gross": 5470,
+        "gross": 4885,
         "discount": 0,
-        "total": 5470
-      }
+        "total": 4885
+      },
+      "finalizedAt": "2026-12-02T13:19:31.054Z"
     },
     {
       "id": "est-1796217055952-grb1",
