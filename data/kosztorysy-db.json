@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T20:58:07.297Z"
+    "updatedAt": "2026-12-02T20:59:55.594Z"
   },
   "priceList": [
     {
@@ -329,146 +329,6 @@
   ],
   "estimates": [
     {
-      "id": "est-1796245062986-mj8i",
-      "status": "final",
-      "archived": false,
-      "title": "",
-      "client": "",
-      "validFrom": "2026-12-02",
-      "validTo": "2026-12-16",
-      "globalDiscount": "",
-      "items": [
-        {
-          "id": "line-1796245083839-swm",
-          "type": "service",
-          "sourceServiceId": "srv-1795519818476",
-          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
-          "unit": "min",
-          "qty": 1,
-          "price": 460,
-          "color": "#fef7dc",
-          "discount": "",
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-12-02T20:57:42.986Z",
-      "updatedAt": "2026-12-02T20:58:07.296Z",
-      "finalizedAt": "2026-12-02T20:58:07.296Z",
-      "summary": {
-        "gross": 460,
-        "discount": 0,
-        "total": 460
-      }
-    },
-    {
-      "id": "est-1796245030716-vry4",
-      "status": "final",
-      "archived": false,
-      "title": "",
-      "client": "",
-      "validFrom": "2026-12-02",
-      "validTo": "2026-12-16",
-      "globalDiscount": "",
-      "items": [
-        {
-          "id": "line-1796244922929-ic0",
-          "type": "service",
-          "sourceServiceId": "srv-1795519818476",
-          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
-          "unit": "min",
-          "qty": 1,
-          "price": 460,
-          "color": "#fef7dc",
-          "discount": "",
-          "note": ""
-        },
-        {
-          "id": "line-1796245028656-bwq",
-          "type": "service",
-          "sourceServiceId": "srv-1795522373032",
-          "name": "Opieka producenta przy nagraniach, produkcji w zewnętrznym studio nagrań",
-          "unit": "h.",
-          "qty": 1,
-          "price": 150,
-          "color": "#f1eafe",
-          "discount": "",
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-12-02T20:55:15.013Z",
-      "updatedAt": "2026-12-02T20:57:10.716Z",
-      "finalizedAt": "2026-12-02T20:57:10.716Z",
-      "summary": {
-        "gross": 610,
-        "discount": 0,
-        "total": 610
-      }
-    },
-    {
-      "id": "est-1796244915012-r5pn",
-      "status": "final",
-      "archived": false,
-      "title": "",
-      "client": "",
-      "validFrom": "2026-12-02",
-      "validTo": "2026-12-16",
-      "globalDiscount": "",
-      "items": [
-        {
-          "id": "line-1796244922929-ic0",
-          "type": "service",
-          "sourceServiceId": "srv-1795519818476",
-          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
-          "unit": "min",
-          "qty": 1,
-          "price": 460,
-          "color": "#fef7dc",
-          "discount": "",
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-12-02T20:55:15.013Z",
-      "updatedAt": "2026-12-02T20:55:27.126Z",
-      "finalizedAt": "2026-12-02T20:55:27.126Z",
-      "summary": {
-        "gross": 460,
-        "discount": 0,
-        "total": 460
-      }
-    },
-    {
-      "id": "est-1796244809714-1k30",
-      "status": "final",
-      "archived": false,
-      "title": "",
-      "client": "",
-      "validFrom": "2026-12-02",
-      "validTo": "2026-12-16",
-      "globalDiscount": "",
-      "items": [
-        {
-          "id": "line-1796244886760-2xx",
-          "type": "service",
-          "sourceServiceId": "srv-1795519815624",
-          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, >5 instrumentów",
-          "unit": "min.",
-          "qty": 1,
-          "price": 280,
-          "color": "#fef7dc",
-          "discount": "",
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-12-02T20:53:29.714Z",
-      "updatedAt": "2026-12-02T20:54:49.393Z",
-      "finalizedAt": "2026-12-02T20:54:49.397Z",
-      "summary": {
-        "gross": 280,
-        "discount": 0,
-        "total": 280
-      }
-    },
-    {
       "id": "est-1796221238560-9g2c",
       "status": "final",
       "archived": false,
@@ -711,6 +571,89 @@
         "discount": 0,
         "total": 6720
       }
+    }
+  ],
+  "trash": [
+    {
+      "id": "est-1796217055952-grb1",
+      "status": "final",
+      "archived": false,
+      "title": "Masz coś PRO",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796217087164-buj",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 16,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "INSTR"
+        },
+        {
+          "id": "line-1796217116428-iun",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "WOKAL"
+        },
+        {
+          "id": "line-1796217180160-o9g",
+          "type": "service",
+          "sourceServiceId": "srv-1795521140804",
+          "name": "Nagranie studyjne",
+          "unit": "h",
+          "qty": 2,
+          "price": 180,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217199898-310",
+          "type": "service",
+          "sourceServiceId": "srv-1795522380945",
+          "name": "Mix do 6 min utworu, Standard, 20-50 ścieżek (max. trzy wersje miksu)",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217208752-uuh",
+          "type": "service",
+          "sourceServiceId": "srv-1795522636016",
+          "name": "Mastering",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 200,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T13:10:55.952Z",
+      "updatedAt": "2026-12-02T13:19:37.983Z",
+      "summary": {
+        "gross": 7360,
+        "discount": 0,
+        "total": 7360
+      },
+      "finalizedAt": "2026-12-02T13:19:37.983Z",
+      "deletedAt": "2026-12-02T20:59:45.568Z"
     },
     {
       "id": "est-1796217290514-rcth",
@@ -790,88 +733,152 @@
         "discount": 0,
         "total": 4885
       },
-      "finalizedAt": "2026-12-02T13:19:31.054Z"
+      "finalizedAt": "2026-12-02T13:19:31.054Z",
+      "deletedAt": "2026-12-02T20:59:44.714Z"
     },
     {
-      "id": "est-1796217055952-grb1",
+      "id": "est-1796244809714-1k30",
       "status": "final",
       "archived": false,
-      "title": "Masz coś PRO",
+      "title": "",
       "client": "",
       "validFrom": "2026-12-02",
       "validTo": "2026-12-16",
       "globalDiscount": "",
       "items": [
         {
-          "id": "line-1796217087164-buj",
+          "id": "line-1796244886760-2xx",
           "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
-          "qty": 16,
-          "price": 300,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "INSTR"
-        },
-        {
-          "id": "line-1796217116428-iun",
-          "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
+          "sourceServiceId": "srv-1795519815624",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, >5 instrumentów",
+          "unit": "min.",
           "qty": 1,
-          "price": 1000,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "WOKAL"
-        },
-        {
-          "id": "line-1796217180160-o9g",
-          "type": "service",
-          "sourceServiceId": "srv-1795521140804",
-          "name": "Nagranie studyjne",
-          "unit": "h",
-          "qty": 2,
-          "price": 180,
-          "color": "#e6f7ed",
-          "discount": "",
-          "note": ""
-        },
-        {
-          "id": "line-1796217199898-310",
-          "type": "service",
-          "sourceServiceId": "srv-1795522380945",
-          "name": "Mix do 6 min utworu, Standard, 20-50 ścieżek (max. trzy wersje miksu)",
-          "unit": "Utwór",
-          "qty": 1,
-          "price": 1000,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": ""
-        },
-        {
-          "id": "line-1796217208752-uuh",
-          "type": "service",
-          "sourceServiceId": "srv-1795522636016",
-          "name": "Mastering",
-          "unit": "Utwór",
-          "qty": 1,
-          "price": 200,
-          "color": "#e6f7ed",
+          "price": 280,
+          "color": "#fef7dc",
           "discount": "",
           "note": ""
         }
       ],
-      "createdAt": "2026-12-02T13:10:55.952Z",
-      "updatedAt": "2026-12-02T13:19:37.983Z",
+      "createdAt": "2026-12-02T20:53:29.714Z",
+      "updatedAt": "2026-12-02T20:54:49.393Z",
+      "finalizedAt": "2026-12-02T20:54:49.397Z",
       "summary": {
-        "gross": 7360,
+        "gross": 280,
         "discount": 0,
-        "total": 7360
+        "total": 280
       },
-      "finalizedAt": "2026-12-02T13:19:37.983Z"
+      "deletedAt": "2026-12-02T20:59:30.693Z"
+    },
+    {
+      "id": "est-1796244915012-r5pn",
+      "status": "final",
+      "archived": false,
+      "title": "",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796244922929-ic0",
+          "type": "service",
+          "sourceServiceId": "srv-1795519818476",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
+          "unit": "min",
+          "qty": 1,
+          "price": 460,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T20:55:15.013Z",
+      "updatedAt": "2026-12-02T20:55:27.126Z",
+      "finalizedAt": "2026-12-02T20:55:27.126Z",
+      "summary": {
+        "gross": 460,
+        "discount": 0,
+        "total": 460
+      },
+      "deletedAt": "2026-12-02T20:59:30.200Z"
+    },
+    {
+      "id": "est-1796245030716-vry4",
+      "status": "final",
+      "archived": false,
+      "title": "",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796244922929-ic0",
+          "type": "service",
+          "sourceServiceId": "srv-1795519818476",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
+          "unit": "min",
+          "qty": 1,
+          "price": 460,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796245028656-bwq",
+          "type": "service",
+          "sourceServiceId": "srv-1795522373032",
+          "name": "Opieka producenta przy nagraniach, produkcji w zewnętrznym studio nagrań",
+          "unit": "h.",
+          "qty": 1,
+          "price": 150,
+          "color": "#f1eafe",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T20:55:15.013Z",
+      "updatedAt": "2026-12-02T20:57:10.716Z",
+      "finalizedAt": "2026-12-02T20:57:10.716Z",
+      "summary": {
+        "gross": 610,
+        "discount": 0,
+        "total": 610
+      },
+      "deletedAt": "2026-12-02T20:59:29.652Z"
+    },
+    {
+      "id": "est-1796245062986-mj8i",
+      "status": "final",
+      "archived": false,
+      "title": "",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796245083839-swm",
+          "type": "service",
+          "sourceServiceId": "srv-1795519818476",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 20-60 instrumentów",
+          "unit": "min",
+          "qty": 1,
+          "price": 460,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T20:57:42.986Z",
+      "updatedAt": "2026-12-02T20:58:07.296Z",
+      "finalizedAt": "2026-12-02T20:58:07.296Z",
+      "summary": {
+        "gross": 460,
+        "discount": 0,
+        "total": 460
+      },
+      "deletedAt": "2026-12-02T20:59:28.920Z"
     }
-  ],
-  "trash": []
+  ]
 }
