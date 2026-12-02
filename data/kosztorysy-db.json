@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T14:20:19.165Z"
+    "updatedAt": "2026-12-02T14:24:27.214Z"
   },
   "priceList": [
     {
@@ -328,6 +328,122 @@
     }
   ],
   "estimates": [
+    {
+      "id": "est-1796221238560-9g2c",
+      "status": "final",
+      "archived": false,
+      "title": "Masz Coś - ECO",
+      "client": "Dawid Sagan",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796221270651-txy",
+          "type": "service",
+          "sourceServiceId": "srv-1795519816081",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 6-20 instrumentów",
+          "unit": "min",
+          "qty": 3,
+          "price": 390,
+          "color": "#fef7dc",
+          "discount": "50%",
+          "note": ""
+        },
+        {
+          "id": "line-1796221299260-ykx",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Perkusja"
+        },
+        {
+          "id": "line-1796221308594-1kr",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 3,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Bass, 2x Gitara"
+        },
+        {
+          "id": "line-1796221326942-4xv",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 2,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Fortepian Rhodes"
+        },
+        {
+          "id": "line-1796221367987-p0l",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 400,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Trąbka solo"
+        },
+        {
+          "id": "line-1796221410901-4lx",
+          "type": "service",
+          "sourceServiceId": "srv-1795521140804",
+          "name": "Nagranie studyjne",
+          "unit": "h",
+          "qty": 2,
+          "price": 180,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": "Wokal"
+        },
+        {
+          "id": "line-1796221424002-hal",
+          "type": "service",
+          "sourceServiceId": "srv-1795522380945",
+          "name": "Mix do 6 min utworu, Standard, 20-50 ścieżek (max. trzy wersje miksu)",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "10%",
+          "note": ""
+        },
+        {
+          "id": "line-1796221437112-vod",
+          "type": "service",
+          "sourceServiceId": "srv-1795522636016",
+          "name": "Mastering",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 200,
+          "color": "#e6f7ed",
+          "discount": "10%",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T14:20:38.561Z",
+      "updatedAt": "2026-12-02T14:24:27.213Z",
+      "finalizedAt": "2026-12-02T14:24:27.213Z",
+      "summary": {
+        "gross": 4225,
+        "discount": 0,
+        "total": 4225
+      }
+    },
     {
       "id": "est-1796220879562-71ci",
       "status": "final",
