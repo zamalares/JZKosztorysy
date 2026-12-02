@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T14:24:27.214Z"
+    "updatedAt": "2026-12-02T20:53:44.682Z"
   },
   "priceList": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "id": "srv-1795519815624",
-      "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, >5 instrumentów",
+      "name": "MUZYKA ROZRYWKOWA – ARANACJA, pilot audio, >5 instrumentów",
       "unit": "min.",
       "price": 280,
       "color": "#fef7dc"
