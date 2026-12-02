@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T13:13:47.060Z"
+    "updatedAt": "2026-12-02T13:17:19.721Z"
   },
   "priceList": [
     {
@@ -328,6 +328,85 @@
     }
   ],
   "estimates": [
+    {
+      "id": "est-1796217290514-rcth",
+      "status": "draft",
+      "archived": false,
+      "title": "Masz coś",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796217330187-uza",
+          "type": "service",
+          "sourceServiceId": "srv-1795519816081",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 6-20 instrumentów",
+          "unit": "min",
+          "qty": 3,
+          "price": 390,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217341385-lsg",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 7,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Instrumenty"
+        },
+        {
+          "id": "line-1796217368979-732",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Wokal"
+        },
+        {
+          "id": "line-1796217430335-acu",
+          "type": "service",
+          "sourceServiceId": "srv-1795522380945",
+          "name": "Mix do 6 min utworu, Standard, 20-50 ścieżek (max. trzy wersje miksu)",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217433798-ft5",
+          "type": "service",
+          "sourceServiceId": "srv-1795522636016",
+          "name": "Mastering",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 200,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T13:14:50.514Z",
+      "updatedAt": "2026-12-02T13:17:19.721Z",
+      "summary": {
+        "gross": 5470,
+        "discount": 0,
+        "total": 5470
+      }
+    },
     {
       "id": "est-1796217055952-grb1",
       "status": "draft",
