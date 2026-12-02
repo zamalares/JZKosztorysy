@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-02T20:56:10.531Z"
+    "updatedAt": "2026-12-02T20:56:30.129Z"
   },
   "priceList": [
     {
@@ -132,28 +132,28 @@
     },
     {
       "id": "srv-1795521131666",
-      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, >5 instrumentów",
+      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, >5 instrumentów",
       "unit": "min",
       "price": 220,
       "color": "#ffece4"
     },
     {
       "id": "srv-1795521132570",
-      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, 6-12 instrumentów",
+      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, 6-12 instrumentów",
       "unit": "min",
       "price": 410,
       "color": "#ffece4"
     },
     {
       "id": "srv-1795521133528",
-      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, 13-20 instrumentów",
+      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, 13-20 instrumentów",
       "unit": "min",
       "price": 600,
       "color": "#ffece4"
     },
     {
       "id": "srv-1795521134600",
-      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, <20 instrumentów",
+      "name": "Kompozycja lub aranżacja muzyki rozrywkowej, tylko partytura, <20 instrumentów",
       "unit": "min",
       "price": 850,
       "color": "#ffece4"
