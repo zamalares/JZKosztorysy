@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-11-25T17:43:35.796Z"
+    "updatedAt": "2026-12-02T13:13:47.060Z"
   },
   "priceList": [
     {
@@ -327,6 +327,86 @@
       "color": "#f1eafe"
     }
   ],
-  "estimates": [],
+  "estimates": [
+    {
+      "id": "est-1796217055952-grb1",
+      "status": "draft",
+      "archived": false,
+      "title": "Masz coś PRO",
+      "client": "",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-16",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1796217087164-buj",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 16,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "INSTR"
+        },
+        {
+          "id": "line-1796217116428-iun",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "WOKAL"
+        },
+        {
+          "id": "line-1796217180160-o9g",
+          "type": "service",
+          "sourceServiceId": "srv-1795521140804",
+          "name": "Nagranie studyjne",
+          "unit": "h",
+          "qty": 2,
+          "price": 180,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217199898-310",
+          "type": "service",
+          "sourceServiceId": "srv-1795522380945",
+          "name": "Mix do 6 min utworu, Standard, 20-50 ścieżek (max. trzy wersje miksu)",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 1000,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796217208752-uuh",
+          "type": "service",
+          "sourceServiceId": "srv-1795522636016",
+          "name": "Mastering",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 200,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T13:10:55.952Z",
+      "updatedAt": "2026-12-02T13:13:47.059Z",
+      "summary": {
+        "gross": 7360,
+        "discount": 0,
+        "total": 7360
+      }
+    }
+  ],
   "trash": []
 }
