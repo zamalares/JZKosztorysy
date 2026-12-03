@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-03T10:07:33.387Z"
+    "updatedAt": "2026-12-03T10:07:52.796Z"
   },
   "priceList": [
     {
@@ -286,14 +286,14 @@
     },
     {
       "id": "srv-1795522630152",
-      "name": "Render i wysłanie stemów/ścieżek po dokonaniu mixu, Paczka (do 8 stemów)",
+      "name": "Render i wysłanie stemów/ścieżek po dokonaniu mixu, Paczka (do 8 stemów)",
       "unit": "Paczka",
       "price": 150,
       "color": "#fef7dc"
     },
     {
       "id": "srv-1795522632150",
-      "name": "Render i wysłanie stemów/ścieżek po dokonaniu mixu, Dodatkowe stemy",
+      "name": "Render i wysłanie stemów/ścieżek po dokonaniu mixu, Dodatkowe stemy",
       "unit": "szt.",
       "price": 20,
       "color": "#fef7dc"
