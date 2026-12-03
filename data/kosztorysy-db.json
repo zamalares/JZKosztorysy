@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-03T10:06:20.442Z"
+    "updatedAt": "2026-12-03T10:07:06.962Z"
   },
   "priceList": [
     {
@@ -209,21 +209,21 @@
     },
     {
       "id": "srv-1795522373032",
-      "name": "Opieka producenta przy nagraniach, produkcji w zewnętrznym studio nagrań",
+      "name": "Opieka producenta przy nagraniach, produkcji w zewnętrznym studio nagrań",
       "unit": "h.",
       "price": 150,
       "color": "#f1eafe"
     },
     {
       "id": "srv-1795522374773",
-      "name": "Edycja podstawowa – Wybór, cięcie śladów",
+      "name": "Edycja podstawowa – Wybór, cięcie śladów",
       "unit": "h.",
       "price": 120,
       "color": "#ffece4"
     },
     {
       "id": "srv-1795522376889",
-      "name": "Edycja głęboka śladów – intonacja, timing",
+      "name": "Edycja głęboka śladów – intonacja, timing",
       "unit": "h.",
       "price": 200,
       "color": "#ffece4"
