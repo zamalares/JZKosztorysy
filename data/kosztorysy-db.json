@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-03T10:05:33.209Z"
+    "updatedAt": "2026-12-03T10:05:47.850Z"
   },
   "priceList": [
     {
@@ -13,28 +13,28 @@
     },
     {
       "id": "srv-2",
-      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 6-12 instrumentów",
+      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 6-12 instrumentów",
       "unit": "min.",
       "price": 410,
       "color": "#e8f1ff"
     },
     {
       "id": "srv-3",
-      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 13-20 instrumentów",
+      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 13-20 instrumentów",
       "unit": "min",
       "price": 670,
       "color": "#e8f1ff"
     },
     {
       "id": "srv-4",
-      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 21-35 instrumentów",
+      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, 21-35 instrumentów",
       "unit": "min",
       "price": 1100,
       "color": "#e8f1ff"
     },
     {
       "id": "srv-5",
-      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, powyżej 35 instrumentów",
+      "name": "MUZYKA KLASYCZNA, FILMOWA, TEATRALNA - KOMPOZYCJA, ARANŻACJA, partytura, powyżej 35 instrumentów",
       "unit": "min",
       "price": 1700,
       "color": "#e8f1ff"
