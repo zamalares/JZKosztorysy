@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-03T10:05:47.850Z"
+    "updatedAt": "2026-12-03T10:06:20.442Z"
   },
   "priceList": [
     {
@@ -104,28 +104,28 @@
     },
     {
       "id": "srv-1795520369323",
-      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, >5 instrumentów",
+      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, >5 instrumentów",
       "unit": "min",
       "price": 170,
       "color": "#f1eafe"
     },
     {
       "id": "srv-1795521128638",
-      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, 6-12 instrumentów",
+      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, 6-12 instrumentów",
       "unit": "min",
       "price": 230,
       "color": "#f1eafe"
     },
     {
       "id": "srv-1795521129758",
-      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, 13-20 instrumentów",
+      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, 13-20 instrumentów",
       "unit": "min",
       "price": 340,
       "color": "#f1eafe"
     },
     {
       "id": "srv-1795521130708",
-      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, <20 instrumentów",
+      "name": "Partytura do wcześniej skomponowanego/aranżowanego w studio utworu, <20 instrumentów",
       "unit": "min",
       "price": 440,
       "color": "#f1eafe"
