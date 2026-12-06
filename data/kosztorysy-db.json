@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-03T10:08:03.620Z"
+    "updatedAt": "2026-12-06T16:22:15.750Z"
   },
   "priceList": [
     {
@@ -328,6 +328,49 @@
     }
   ],
   "estimates": [
+    {
+      "id": "est-1796573865921-wiol",
+      "status": "draft",
+      "archived": false,
+      "title": "Kolęda Twojej Drogi",
+      "client": "Natasza",
+      "validFrom": "2026-12-06",
+      "validTo": "2026-12-20",
+      "globalDiscount": "20%",
+      "items": [
+        {
+          "id": "line-1796573929609-5i3",
+          "type": "service",
+          "sourceServiceId": "srv-1795519815624",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, >5 instrumentów",
+          "unit": "min.",
+          "qty": 5,
+          "price": 280,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1796573946126-qnm",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 5,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Drums, bass, piano, guitar, trumpet live"
+        }
+      ],
+      "createdAt": "2026-12-06T16:17:45.921Z",
+      "updatedAt": "2026-12-06T16:22:15.741Z",
+      "summary": {
+        "gross": 2900,
+        "discount": 580,
+        "total": 2320
+      }
+    },
     {
       "id": "est-1796221238560-9g2c",
       "status": "final",
