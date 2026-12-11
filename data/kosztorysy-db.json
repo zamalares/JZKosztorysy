@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-11T17:35:06.266Z"
+    "updatedAt": "2026-12-11T17:35:37.763Z"
   },
   "priceList": [
     {
@@ -561,122 +561,6 @@
       }
     },
     {
-      "id": "est-1797009582240-q71o",
-      "status": "final",
-      "archived": false,
-      "title": "Produkcja piosenki - Nocne Marki",
-      "client": "Jakub Szymański",
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-31",
-      "globalDiscount": "",
-      "items": [
-        {
-          "id": "line-1797009695159-h5k",
-          "type": "service",
-          "sourceServiceId": "srv-1795519816081",
-          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 6-20 instrumentów",
-          "unit": "min",
-          "qty": 4,
-          "price": 390,
-          "color": "#fef7dc",
-          "discount": "",
-          "note": ""
-        },
-        {
-          "id": "line-1797009737304-5oe",
-          "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
-          "qty": 1,
-          "price": 250,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "Perkusja"
-        },
-        {
-          "id": "line-1797009741518-srz",
-          "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
-          "qty": 1,
-          "price": 300,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "Gitara Basowa"
-        },
-        {
-          "id": "line-1797009742703-54v",
-          "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
-          "qty": 2,
-          "price": 300,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "Gitary elektryczne"
-        },
-        {
-          "id": "line-1797009746238-syj",
-          "type": "service",
-          "sourceServiceId": "srv-1795521139652",
-          "name": "Wynajem sesyjnego muzyka",
-          "unit": "usł.",
-          "qty": 1,
-          "price": 250,
-          "color": "#e8f1ff",
-          "discount": "",
-          "note": "Syntezator"
-        },
-        {
-          "id": "line-1797009823703-cgr",
-          "type": "service",
-          "sourceServiceId": "srv-1795521140804",
-          "name": "Nagranie studyjne",
-          "unit": "h",
-          "qty": 2,
-          "price": 180,
-          "color": "#e6f7ed",
-          "discount": "",
-          "note": ""
-        },
-        {
-          "id": "line-1797009894849-069",
-          "type": "service",
-          "sourceServiceId": "srv-1795522379679",
-          "name": "Mix do 6 min utworu, Small, Do 20 ścieżek (max. trzy wersje miksu)",
-          "unit": "Utwór",
-          "qty": 1,
-          "price": 550,
-          "color": "#e8f1ff",
-          "discount": "10%",
-          "note": ""
-        },
-        {
-          "id": "line-1797009907301-pxr",
-          "type": "service",
-          "sourceServiceId": "srv-1795522636016",
-          "name": "Mastering",
-          "unit": "Utwór",
-          "qty": 1,
-          "price": 200,
-          "color": "#e6f7ed",
-          "discount": "10%",
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-12-11T17:19:42.240Z",
-      "updatedAt": "2026-12-11T17:25:38.484Z",
-      "finalizedAt": "2026-12-11T17:25:38.484Z",
-      "summary": {
-        "gross": 3995,
-        "discount": 0,
-        "total": 3995
-      }
-    },
-    {
       "id": "est-1796573865921-wiol",
       "status": "draft",
       "archived": false,
@@ -965,6 +849,123 @@
     }
   ],
   "trash": [
+    {
+      "id": "est-1797009582240-q71o",
+      "status": "final",
+      "archived": false,
+      "title": "Produkcja piosenki - Nocne Marki",
+      "client": "Jakub Szymański",
+      "validFrom": "2026-12-11",
+      "validTo": "2026-12-31",
+      "globalDiscount": "",
+      "items": [
+        {
+          "id": "line-1797009695159-h5k",
+          "type": "service",
+          "sourceServiceId": "srv-1795519816081",
+          "name": "MUZYKA ROZRYWKOWA – ARANŻACJA, pilot audio, 6-20 instrumentów",
+          "unit": "min",
+          "qty": 4,
+          "price": 390,
+          "color": "#fef7dc",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1797009737304-5oe",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 250,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Perkusja"
+        },
+        {
+          "id": "line-1797009741518-srz",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Gitara Basowa"
+        },
+        {
+          "id": "line-1797009742703-54v",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 2,
+          "price": 300,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Gitary elektryczne"
+        },
+        {
+          "id": "line-1797009746238-syj",
+          "type": "service",
+          "sourceServiceId": "srv-1795521139652",
+          "name": "Wynajem sesyjnego muzyka",
+          "unit": "usł.",
+          "qty": 1,
+          "price": 250,
+          "color": "#e8f1ff",
+          "discount": "",
+          "note": "Syntezator"
+        },
+        {
+          "id": "line-1797009823703-cgr",
+          "type": "service",
+          "sourceServiceId": "srv-1795521140804",
+          "name": "Nagranie studyjne",
+          "unit": "h",
+          "qty": 2,
+          "price": 180,
+          "color": "#e6f7ed",
+          "discount": "",
+          "note": ""
+        },
+        {
+          "id": "line-1797009894849-069",
+          "type": "service",
+          "sourceServiceId": "srv-1795522379679",
+          "name": "Mix do 6 min utworu, Small, Do 20 ścieżek (max. trzy wersje miksu)",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 550,
+          "color": "#e8f1ff",
+          "discount": "10%",
+          "note": ""
+        },
+        {
+          "id": "line-1797009907301-pxr",
+          "type": "service",
+          "sourceServiceId": "srv-1795522636016",
+          "name": "Mastering",
+          "unit": "Utwór",
+          "qty": 1,
+          "price": 200,
+          "color": "#e6f7ed",
+          "discount": "10%",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-11T17:19:42.240Z",
+      "updatedAt": "2026-12-11T17:25:38.484Z",
+      "finalizedAt": "2026-12-11T17:25:38.484Z",
+      "summary": {
+        "gross": 3995,
+        "discount": 0,
+        "total": 3995
+      },
+      "deletedAt": "2026-12-11T17:35:22.755Z"
+    },
     {
       "id": "est-1796292147602-jh86",
       "status": "final",
